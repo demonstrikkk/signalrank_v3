@@ -1,0 +1,7 @@
+Senior AI Engineer - Founding Team
+
+Build an evidence-first recruiting and matching product. Own semantic search, candidate matching,
+retrieval, ranking, vector search, BM25 and reranking. Design ranking evaluation using NDCG, MRR,
+and Recall@K; ship production ML systems with model serving, low latency, monitoring, and scalable
+feedback loops from recruiters and product users. The ideal builder has startup ownership and can
+turn behavioral hiring signals into responsible, auditable recruiter decision support.

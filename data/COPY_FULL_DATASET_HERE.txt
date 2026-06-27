@@ -1,0 +1,20 @@
+The full challenge dataset is intentionally not bundled because candidates.jsonl is very large.
+
+Place the full file here:
+
+data/candidates.jsonl
+
+Then run:
+
+make full-rank
+make validate-full
+
+The full-rank command produces:
+- outputs/submission.csv
+- outputs/analysis.json
+- outputs/review_queue.csv
+- outputs/trap_report.json
+- outputs/evidence_ledger.json
+- outputs/verification_questions.json
+- outputs/shortlist_quality_report.json
+- outputs/calibration_report.json

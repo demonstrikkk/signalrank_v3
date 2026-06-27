@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.env
+.venv/
+node_modules/
+dist/
+outputs/*.csv
+outputs/*.json
+data/candidates.jsonl
+.DS_Store
+.zip
+test-tmp/
+runs/

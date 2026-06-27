@@ -1,0 +1,129 @@
+role:
+  title: Senior AI Engineer - Founding Team
+  company_context: Redrob AI
+  preferred_experience_years:
+    min: 5
+    max: 9
+    soft_min: 4
+    soft_max: 12
+
+weights:
+  jd_core_match: 0.28
+  career_evidence: 0.18
+  production_ml_depth: 0.14
+  ranking_eval_depth: 0.12
+  seniority_fit: 0.08
+  product_company_fit: 0.07
+  behavioral_hireability: 0.07
+  logistics_fit: 0.04
+  external_validation: 0.02
+
+positive_clusters:
+  retrieval_ranking:
+    - embedding
+    - embeddings
+    - vector search
+    - semantic search
+    - hybrid search
+    - information retrieval
+    - search ranking
+    - ranking system
+    - recommendation system
+    - recommender
+    - reranking
+    - learning to rank
+    - bm25
+    - faiss
+    - elasticsearch
+    - opensearch
+    - qdrant
+    - milvus
+    - weaviate
+    - pinecone
+    - relevance
+  production_ml:
+    - production ml
+    - model deployment
+    - ml pipeline
+    - mlflow
+    - model serving
+    - inference
+    - monitoring
+    - docker
+    - kubernetes
+    - airflow
+    - kafka
+    - spark
+    - fastapi
+    - aws
+    - gcp
+    - azure
+    - databricks
+  evaluation:
+    - ndcg
+    - mrr
+    - map
+    - precision@k
+    - recall@k
+    - a/b testing
+    - ab testing
+    - experiment
+    - ranking metrics
+    - offline evaluation
+    - online evaluation
+  python_backend:
+    - python
+    - fastapi
+    - pandas
+    - numpy
+    - scikit-learn
+    - sklearn
+    - pytorch
+    - api
+    - backend
+    - sql
+  llm_nlp:
+    - llm
+    - llms
+    - rag
+    - transformers
+    - nlp
+    - fine tuning
+    - finetuning
+    - lora
+    - qlora
+    - peft
+    - prompt engineering
+  product_context:
+    - product
+    - saas
+    - startup
+    - marketplace
+    - hr tech
+    - recruiting
+    - matching
+    - search platform
+    - user-facing
+
+negative_clusters:
+  weak_domains:
+    - marketing manager
+    - content writer
+    - graphic designer
+    - accountant
+    - sales executive
+    - customer support
+    - operations manager
+    - civil engineer
+    - mechanical engineer
+  research_only:
+    - research assistant
+    - phd researcher
+    - academic research
+    - papers only
+    - lab only
+  shallow_llm:
+    - langchain demo
+    - chatbot demo
+    - prompt-only
+    - prompt only

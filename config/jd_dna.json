@@ -1,0 +1,95 @@
+{
+  "project_name": "SignalRank",
+  "positioning": "Evidence-based recruiter intelligence system for Redrob Senior AI Engineer challenge",
+  "target_role": {
+    "title": "Senior AI Engineer - Founding Team",
+    "ideal_archetype": "Production AI Search / Ranking Builder",
+    "preferred_experience_years": {"min": 5, "max": 9, "soft_min": 4, "soft_max": 12},
+    "preferred_locations": ["India", "Pune", "Noida", "Delhi", "Delhi NCR", "Bengaluru", "Bangalore", "Hyderabad", "Mumbai", "Gurgaon", "Gurugram"],
+    "company_context": ["founding team", "startup", "product company", "AI product", "HR tech", "marketplace", "SaaS"],
+    "must_verify_in_interview": ["retrieval/ranking system ownership", "ranking evaluation metrics", "production ML deployment", "latency/scale tradeoffs", "claim authenticity"]
+  },
+  "clusters": {
+    "retrieval_ranking": {
+      "weight": 1.0,
+      "terms": [
+        "retrieval", "information retrieval", "search relevance", "search ranking", "search quality", "ranking system", "ranker", "learning to rank", "ltr", "lambdaMART", "xgboost ranker", "lightgbm ranker", "recommender", "recommendation system", "recommendation engine", "personalization", "matching system", "matching engine", "semantic search", "hybrid search", "vector search", "dense retrieval", "sparse retrieval", "bm25", "tf-idf", "reranker", "reranking", "cross encoder", "bi encoder", "candidate matching", "document matching", "nearest neighbor", "approximate nearest neighbor", "ann search", "hnsw", "ivf", "faiss", "milvus", "qdrant", "weaviate", "pinecone", "elasticsearch", "opensearch", "solr", "vector database", "vector db", "vector index", "embedding search", "embeddings", "query understanding", "intent matching", "relevance optimization", "feed ranking", "marketplace ranking"
+      ]
+    },
+    "production_ml": {
+      "weight": 0.9,
+      "terms": [
+        "production ml", "ml pipeline", "model pipeline", "feature pipeline", "model serving", "model deployment", "deployed model", "inference", "batch inference", "online inference", "feature store", "model monitoring", "drift", "data drift", "embedding drift", "latency", "throughput", "scalability", "on-call", "observability", "mlops", "mlflow", "kubeflow", "bentoml", "docker", "kubernetes", "fastapi", "airflow", "kafka", "spark", "databricks", "aws", "gcp", "azure", "ci/cd", "production", "deployed", "served", "users", "scale", "real-time", "near real-time", "monitoring"
+      ]
+    },
+    "evaluation_metrics": {
+      "weight": 0.85,
+      "terms": [
+        "ndcg", "mrr", "map", "mean average precision", "precision@k", "recall@k", "hit rate", "ranking metric", "offline evaluation", "online evaluation", "a/b test", "ab test", "experiment", "experimentation", "relevance", "conversion", "ctr", "search quality", "evaluation metric", "model evaluation", "counterfactual evaluation", "interleaving", "holdout", "validation set", "calibration"
+      ]
+    },
+    "python_ai_stack": {
+      "weight": 0.65,
+      "terms": [
+        "python", "pytorch", "tensorflow", "scikit-learn", "sklearn", "numpy", "pandas", "transformers", "hugging face", "sentence transformers", "langchain", "llamaindex", "rag", "llm", "nlp", "bert", "fine-tuning", "lora", "qlora", "peft", "fastapi", "sql", "api", "backend", "microservice"
+      ]
+    },
+    "product_ownership": {
+      "weight": 0.55,
+      "terms": [
+        "owned", "ownership", "led", "designed", "architected", "launched", "built", "end-to-end", "founding", "startup", "product", "roadmap", "customer", "user-facing", "marketplace", "saas", "hr tech", "recruiting", "talent", "ats", "growth", "conversion", "business metric", "stakeholder"
+      ]
+    },
+    "negative_research_only": {
+      "weight": -0.35,
+      "terms": ["research only", "publication", "papers", "academic", "phd", "lab", "thesis"]
+    },
+    "wrong_domain": {
+      "weight": -0.25,
+      "terms": ["marketing", "sales", "content", "graphic design", "accounting", "finance executive", "customer support", "civil engineer", "mechanical engineer", "hr manager", "operations manager"]
+    }
+  },
+  "semantic_concepts": {
+    "search_and_retrieval_ownership": {
+      "weight": 1.0,
+      "aliases": [
+        "improved search relevance", "owned relevance quality", "built document matching infrastructure", "candidate matching infrastructure", "nearest neighbor matching service", "user intent matching", "query understanding system", "retrieval pipeline", "search platform", "large scale search", "ranking pipeline", "search ranking pipeline", "matching platform", "marketplace search", "talent matching", "job candidate matching", "resume matching", "profile matching", "relevance engineering", "semantic retrieval", "dense retrieval", "sparse retrieval", "hybrid retrieval", "bm25", "vector recall", "ann search", "nearest neighbor search", "hnsw", "faiss", "milvus", "weaviate", "pinecone", "elasticsearch", "opensearch", "matching engine"
+      ]
+    },
+    "recommendation_and_personalization": {
+      "weight": 0.85,
+      "aliases": [
+        "personalized recommendations", "feed ranking", "recommendation engine", "recommendation platform", "collaborative filtering", "content based recommendation", "ranking candidates for users", "marketplace recommendation", "relevance personalization", "user item matching", "ranking feed quality", "learning to rank", "reranking", "re-ranking model", "pairwise ranking", "listwise ranking", "candidate recommendation", "relevance scoring"
+      ]
+    },
+    "production_ai_systems": {
+      "weight": 0.9,
+      "aliases": [
+        "served model in production", "deployed machine learning system", "production inference service", "model monitoring and drift", "low latency inference", "real time feature pipeline", "ml system at scale", "on call for model quality", "production ai platform", "monitored retrieval quality", "deployed ml system", "production ml", "latency optimization", "p95 latency", "kubernetes", "bentoml", "fastapi", "model serving", "observability", "drift detection", "batch inference", "real-time inference"
+      ]
+    },
+    "ranking_measurement": {
+      "weight": 0.8,
+      "aliases": [
+        "measured search quality", "offline ranking evaluation", "online relevance experiment", "ranking ab test", "evaluated recommendation quality", "precision recall at k", "click through rate experiment", "conversion experiment", "relevance metric", "human relevance labels", "ndcg", "ndcg at 10", "mrr", "map", "recall at k", "precision at k", "a/b testing", "online evaluation", "offline evaluation", "relevance labels", "calibration", "ranking metrics", "evaluation harness"
+      ]
+    },
+    "startup_product_builder": {
+      "weight": 0.55,
+      "aliases": [
+        "built product end to end", "founding engineer", "zero to one product", "owned product roadmap", "worked directly with customers", "launched user facing feature", "startup engineering ownership", "small team ownership", "built end-to-end", "owned product", "shipped product", "zero to one", "startup ownership", "product engineering", "customer feedback loop", "recruiter feedback loop"
+      ]
+    }
+  },
+  "product_company_keywords": ["product", "saas", "startup", "ai", "fintech", "marketplace", "platform", "hr tech", "recruiting", "ecommerce", "search", "recommendation", "consumer", "b2b", "founding"],
+  "service_companies": ["tcs", "infosys", "wipro", "cognizant", "capgemini", "accenture", "mindtree", "ltimindtree", "hcl", "tech mahindra", "mphasis"],
+  "responsible_ai_guardrails": {
+    "do_not_score": ["gender", "religion", "caste", "race", "disability", "marital status", "political identity"],
+    "score_only": ["job-relevant evidence", "career history", "skills with proof", "behavioral availability", "location/relocation only when job-relevant", "verified activity"],
+    "policy": "SignalRank is decision support, not automated hiring. Auto-shortlist means review first, not hire automatically."
+  },
+  "verdict_gates": {
+    "auto_shortlist": {"score": 0.84, "confidence": 0.78, "trap_risk": 0.10, "technical_fit": 0.80, "behavioral_fit": 0.70, "claim_evidence_gap": 0.20},
+    "risk_review": {"trap_risk": 0.45, "prompt_injection_risk": 0.25, "claim_evidence_gap": 0.38}
+  }
+}

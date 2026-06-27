@@ -1,0 +1,29 @@
+services:
+  ranker:
+    build: .
+    command: ["python", "-m", "ranker.rank", "--candidates", "data/sample_candidates.json", "--out", "outputs/submission.csv"]
+    volumes:
+      - ./outputs:/app/outputs
+
+  api:
+    build: .
+    command: ["uvicorn", "app.backend.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./outputs:/app/outputs
+    env_file:
+      - .env
+
+  frontend:
+    image: node:22-alpine
+    working_dir: /app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "5173:5173"
+    environment:
+      # For Docker networking, use the service name; for host access, use localhost
+      # Set via .env file for deployment flexibility
+      - VITE_API_URL=${VITE_API_URL:-http://localhost:8000}
+    volumes:
+      - ./app/frontend:/app
